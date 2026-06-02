@@ -80,7 +80,7 @@ function App() {
           }
         })
       },
-      { threshold: 0.15, rootMargin: '-20% 0px -55% 0px' }
+      { threshold: 0, rootMargin: '-20% 0px -20% 0px' }
     )
 
     sections.forEach((section) => observer.observe(section))
